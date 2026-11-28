@@ -1,3 +1,141 @@
-HI <br>
-This is testing page.
-this is Sadiqul Amins Home Page.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Sadiqul Amin</title>
+<meta name="description" content="Md. Sadiqul Amin: Lead Engineer at Samsung R&D Institute Bangladesh. Interested in software maintenance and evolution, regression testing and LLM-assisted development. Prospective thesis MSc student, Fall 2027.">
+<style>
+  :root {
+    --ink: #1d2430;
+    --muted: #5b6573;
+    --line: #e3e7ec;
+    --accent: #1f5fa8;
+    --bg: #fbfcfd;
+    --chip: #eef3f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6e9ee; --muted: #a3acb8; --line: #2b323c; --accent: #7fb2ec; --bg: #14181e; --chip: #1e2631; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.65 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 28px; margin-bottom: 8px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; font-weight: 600; letter-spacing: -0.01em; }
+  .role { color: var(--muted); margin: 0 0 18px; font-size: 1.02rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 18px; font: 15px/1.4 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    font: 600 0.82rem/1 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+    margin: 40px 0 14px;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0; padding-left: 1.2em; }
+  li { margin: 0 0 8px; }
+  .notice {
+    background: var(--chip); border-left: 3px solid var(--accent);
+    padding: 12px 16px; border-radius: 4px; font-size: 0.97rem;
+  }
+  .entry { display: grid; grid-template-columns: 150px 1fr; gap: 4px 20px; margin-bottom: 18px; }
+  .when { color: var(--muted); font: 14px/1.7 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .what strong { font-weight: 600; }
+  .what .sub { color: var(--muted); font-size: 0.95rem; }
+  .project { margin-bottom: 18px; }
+  .project .name { font-weight: 600; }
+  .tags { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span {
+    background: var(--chip); color: var(--muted); border-radius: 999px; padding: 1px 10px;
+    font: 12.5px/1.8 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+  @media (max-width: 560px) {
+    main { padding-top: 36px; }
+    .entry { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Md. Sadiqul Amin</h1>
+    <p class="role">Lead Engineer, Samsung R&amp;D Institute Bangladesh &middot; Dhaka, Bangladesh</p>
+    <div class="links">
+      <a href="mailto:sadiq.cseru@gmail.com">sadiq.cseru@gmail.com</a>
+      <a href="https://github.com/sadiq-nayeem">GitHub</a>
+      <a href="https://linkedin.com/in/sadiqul-amin">LinkedIn</a>
+    </div>
+  </header>
+
+  <h2>About</h2>
+  <p>I am a software engineer with over seven years of industry experience on the Samsung Internet browser team, working mainly on large-scale C++ and Chromium maintenance, debugging and cross-platform integration, and more recently on Android modernization and LLM-assisted developer tooling.</p>
+  <p>Day-to-day work on a codebase the size of Chromium raises recurring questions that I would like to study empirically: how upstream API changes propagate through downstream code, how teams decide what to re-test during large upgrades, and when LLM-assisted development can be trusted.</p>
+  <p class="notice">I am seeking a <strong>thesis-based MSc in Software Engineering</strong> starting <strong>Fall 2027</strong>.</p>
+
+  <h2>Research interests</h2>
+  <ul>
+    <li><strong>Software maintenance and evolution:</strong> API migration, change impact analysis, and regression risk during upstream upgrades</li>
+    <li><strong>Regression testing and software quality</strong> in large, long-lived codebases</li>
+    <li><strong>Debugging and defect localization:</strong> crash and log analysis across components and device configurations</li>
+    <li><strong>LLM-assisted development:</strong> reliability, evaluation and verification of AI coding agents in real workflows</li>
+    <li><strong>Cost of builds and CI:</strong> efficiency of build, test and validation pipelines</li>
+  </ul>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="when">Mar 2023 &ndash; present</div>
+    <div class="what">
+      <strong>Lead Engineer</strong>, Samsung R&amp;D Institute Bangladesh
+      <div class="sub">C++ middleware and API migration across Chromium releases, including resolving build-breaking conflicts; Windows desktop integration for cross-device &ldquo;Continue on PC&rdquo; (C++ SDK, C#, TypeScript); biometric and security feature integration. Since 2025: Android modernization with Kotlin and Jetpack Compose, LLM-powered assistant prototypes, and internal LLM-assisted tooling and automation.</div>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="when">May 2021 &ndash; Feb 2023</div>
+    <div class="what">
+      <strong>Senior Software Engineer</strong>, Samsung R&amp;D Institute Bangladesh
+      <div class="sub">Chromium engine maintenance for Samsung Internet on Android; integration of security patches and stability updates; diagnosis of launch-blocking C++ crashes and Blink rendering and layout defects.</div>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="when">May 2019 &ndash; Apr 2021</div>
+    <div class="what">
+      <strong>Software Engineer</strong>, Samsung R&amp;D Institute Bangladesh
+      <div class="sub">Python/Qt log-analysis tool for developer debugging; Tizen compliance testing for smartwatch releases; open-source license and security verification for third-party components.</div>
+    </div>
+  </div>
+  <p class="sub" style="color:var(--muted);font-size:0.93rem">My professional work is on proprietary code, so the projects below are personal ones.</p>
+
+  <h2>Selected projects</h2>
+  <div class="project">
+    <a class="name" href="https://github.com/sadiq-nayeem/net-meter">NetMeter</a>: a lightweight network bandwidth meter for Windows and Linux. It reads interface byte counters without packet capture, keeps daily and monthly history in SQLite, and offers optional per-application accounting (eBPF on Linux). It has a test suite and cross-platform CI.
+    <div class="tags"><span>C++20</span><span>Qt 6</span><span>CMake</span><span>SQLite</span><span>eBPF</span><span>GitHub Actions</span></div>
+  </div>
+  <div class="project">
+    <a class="name" href="https://github.com/sadiq-nayeem/quick-note">QuickNote</a>: a Chrome extension for fast note-taking with markdown, tags, reminders, regex search and rule-based auto-archiving, built using LLM-assisted development.
+    <div class="tags"><span>JavaScript</span><span>Chrome Extensions (MV3)</span></div>
+  </div>
+  <div class="project">
+    <a class="name" href="https://github.com/sadiq-nayeem/ChargingStatusNotification">Charging Notifier</a>: a small Android app that notifies the battery level when a charger is connected or disconnected.
+    <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span></div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="when">2015 &ndash; 2019</div>
+    <div class="what">
+      <strong>B.Sc. Engineering in Computer Science and Engineering</strong>
+      <div class="sub">University of Rajshahi, Bangladesh</div>
+    </div>
+  </div>
+
+  <h2>Skills</h2>
+  <p>C++, Chromium/Blink, Kotlin, Jetpack Compose, Java, Python, JavaScript, C#, TypeScript, Qt, SQL, Git/Gerrit, Selenium, CMake.</p>
+
+  <footer>Last updated November 2026.</footer>
+</main>
+</body>
+</html>
